@@ -8,4 +8,4 @@ This is a wiki on how to compile GnuRadio on the Raspberry Pi.
 
 3) An external antenna is highly desired for use with this dongle (rtl28xxu).
 
-4) 
+4) Blah blah blah
