@@ -4,4 +4,4 @@ This is a wiki on how to compile GnuRadio on the Raspberry Pi.
 
 2)Go to the following URL for a good article on this 
 
-[Gnu on the Pi](http://www.rs-online.com/designspark/electronics/eng/blog/taking-the-raspberry-pi-2-for-a-test-drive-with-gnu-radio-2)
+**[Gnu on the Pi](http://www.rs-online.com/designspark/electronics/eng/blog/taking-the-raspberry-pi-2-for-a-test-drive-with-gnu-radio-2)**
