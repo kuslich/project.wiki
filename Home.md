@@ -1,6 +1,6 @@
 ## This is a wiki on how to compile GnuRadio on the Raspberry Pi.
 
-### 1) First of all,the older model 1 raspi will work as a source of signal from a radio dongle but is too slow for some applications.  I recommend that only the newer Model 2 Raspi be use for these experiments.
+### 1) First of all,the older model 1 raspi will work as a source of signal from a radio dongle but is too slow for some applications.  I recommend that only the newer Model 2 Raspi be used for these experiments.
 
 ### 2)Go to the following URL for a good article on this 
 
